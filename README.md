@@ -147,7 +147,7 @@ Provisioned a dual-homed pfSense CE (FreeBSD) firewall to segment an internal Ac
 
 **Tech Stack:** pfSense CE (FreeBSD), Suricata IPS, ETOpen Rulesets, VirtualBox Networking, PowerShell
 
-🔗 **Repository**: [Add Repository Link]
+🔗 **Repository**: [View Edge Networking & Perimeter Defense](https://github.com/LJPompey/Edge-Networking-Perimeter-Defense-pfSense-Suricata-Active-IPS)
 
 #### 2. 🚨 Automated SOC Pipeline & Detection Engineering
 **End-to-End SIEM Telemetry, File Integrity Monitoring, and Incident Tracking**
@@ -158,7 +158,7 @@ Engineered a local Security Operations Center (SOC) pipeline combining Wazuh SIE
 
 **Tech Stack:** Wazuh SIEM, Sysmon, TheHive, Ubuntu Linux, Windows Server, UFW, PowerShell
 
-🔗 **Repository**: [Add Repository Link]
+🔗 **Repository**: [View Automated SOC Pipeline & Detection Engineering](https://github.com/LJPompey/Cloud-Based-SOC-Automation)
 
 #### 3. 🦠 Real-World Malware Remediation & Incident Response
 **Live-Fire InfoStealer Trojan Triage, Containment, and Eradication**
@@ -184,7 +184,7 @@ Architected a hybrid identity environment bridging an on-premises Active Directo
 
 **Tech Stack:** Windows Server, Active Directory, Microsoft Entra ID, Entra Connect Sync, Microsoft Intune, VirtualBox
 
-🔗 **Repository**: [Add Repository Link]
+🔗 **Repository**: [View Hybrid Cloud Identity & Endpoint Management](https://github.com/LJPompey/Cloud-Native-Endpoint-Management-Deploying-Microsoft-Entra-ID-and-Intune)
 
 #### 2. 🔐 IAM Expansion: Keycloak Identity Provider & Encrypted LDAPS
 **Containerized SSO Integration with Local Active Directory**
@@ -195,7 +195,7 @@ Expanded enterprise identity capabilities by deploying a Dockerized Keycloak Ide
 
 **Tech Stack:** Keycloak, Docker, Ubuntu Server, Active Directory, LDAPS, SSL/TLS
 
-🔗 **Repository**: [Add Repository Link]
+🔗 **Repository**: [View IAM Expansion: Keycloak Identity Provider & Encrypted LDAPS](https://github.com/LJPompey/Enterprise-IAM-Expansion-Secure-LDAPS-Federation-Keycloak-Active-Directory-)
 
 #### 3. 💻 Project X: Enterprise Network & Active Directory Homelab
 **Virtualized Enterprise Infrastructure, Network Segmentation, and Systems Administration**
