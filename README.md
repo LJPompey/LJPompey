@@ -2,11 +2,11 @@
   
 # Hi, I'm La'Mont Pompey Jr. 👋🏾
 
-**Customer Service Associate @Wawa | Security Automation & CTI | Perimeter Defense & IAM | Engineering SOC Workflows & CI/CD Pipelines**
+**Customer Service Associate @Wawa | AI & LLM Security | SOC Automation & Detection Engineering | Perimeter Defense & IAM**
 
-Early-career cybersecurity professional specializing in Blue Team operations, perimeter defense, threat detection, incident response, identity management, SIEM/SOAR integration, and infrastructure automation.
+Early-career cybersecurity professional specializing in Blue Team operations, AI/LLM security, threat detection, perimeter defense, incident response, identity management, SIEM/SOAR integration, and security automation.
 
-🎯 **Open to: Junior SOC Analyst, Security Analyst, Security Engineering, IT Support Specialist, and IT Technician opportunities.**
+🎯 **Open to: Junior SOC Analyst, Security Analyst, Security Engineering, AI Security, IT Support Specialist, and IT Technician opportunities.**
 
 </div>
 
@@ -14,17 +14,17 @@ Early-career cybersecurity professional specializing in Blue Team operations, pe
 
 ### 👨🏾‍💻 About Me
 
-I am an **early-career cybersecurity professional** specializing in **Blue Team operations, threat detection, perimeter defense, and enterprise identity architecture.** My professional background includes working as a **Cybersecurity Intern** at Digital Disruption LLC, where **I analyzed industry-wide incident response vulnerabilities and evaluated enterprise cloud security solutions.** 
+I am an **early-career cybersecurity professional** specializing in **Blue Team operations, AI & LLM security, threat detection, perimeter defense, and enterprise identity architecture.** My professional background includes working as a **Cybersecurity Intern** at Digital Disruption LLC, where **I analyzed industry-wide incident response vulnerabilities and evaluated enterprise cloud security solutions.** 
 
-Currently, **I am focused on bridging the gap between theory and execution by engineering production-grade enterprise homelabs, deploying active IPS perimeter defenses, automating SOC incident response workflows, and managing hybrid cloud identity environments.**
+Currently, **I focus on bridging the gap between theory and execution by engineering production-grade enterprise homelabs, deploying zero-trust AI agent guardrails, automating privacy-first local LLM SOC triage workflows, configuring active IPS perimeter defenses, and managing hybrid cloud identity environments.**
 
-My **core** objective: **To design and deploy the critical telemetry, alerting architecture, and automation playbooks that empower security analysts to effectively hunt and triage real-world threats.**
+My **core** objective: **To design and deploy the critical telemetry, guardrails, alerting architecture, and automation playbooks that empower security analysts to hunt and triage real-world threats effectively.**
 
-🔐 Experienced with **pfSense, Suricata (IDS/IPS), Wazuh, Sysmon, Splunk, Security Onion, TheHive, Shuffle SOAR, Wireshark, Tenable Nessus, OSForensics, Autopsy, Active Directory, Microsoft Entra ID, Intune (MDM), Keycloak (LDAPS), AWS, Azure, Docker, Python, PowerShell, Bash, and Virtualization (VirtualBox/VMware/Hyper-V).**
+🔐 Experienced with **pfSense, Suricata (IDS/IPS), Wazuh, Sysmon, Splunk, Security Onion, TheHive, Shuffle SOAR, Ollama (Local LLMs), FastAPI, OWASP LLM Top 10, MITRE ATT&CK / ATLAS, Wireshark, Tenable Nessus, OSForensics, Autopsy, Active Directory, Microsoft Entra ID, Intune (MDM), Keycloak (LDAPS), AWS, Azure, Docker, Python, PowerShell, Bash, and Virtualization (VirtualBox/VMware/Hyper-V).**
 
 🎓 B.A. in Computing & Informatics with a 3.9 GPA / Summa Cum Laude (Cybersecurity Concentration)  
 📜 Certifications: CompTIA Security+ & Google Cybersecurity Certificate  
-📍 Location: Willingboro, NJ (Greater Philadelphia Area) | Open to local, hybrid, & remote roles
+📍 Location: Willingboro, NJ (Greater Philadelphia Area) | Open to local, hybrid, remote, & relocation roles
 
 ---
 
@@ -39,6 +39,14 @@ My **core** objective: **To design and deploy the critical telemetry, alerting a
 ---
 
 ### 🛠️ Technical Skills
+
+**AI & LLM Security**<br>
+![Ollama](https://img.shields.io/badge/Ollama-FFFFFF?logo=ollama&logoColor=black)
+![Local LLMs](https://img.shields.io/badge/Local_LLMs_(Llama_3.1)-000000)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![OWASP LLM Top 10](https://img.shields.io/badge/OWASP-LLM_Top_10-FF6F00)
+![MITRE ATLAS](https://img.shields.io/badge/MITRE-ATLAS-CE1126)
+![Prompt Injection Defense](https://img.shields.io/badge/Prompt_Injection_Defense-2E8B57)
 
 **Security Operations, Monitoring & Perimeter Defense**<br>
 ![pfSense](https://img.shields.io/badge/pfSense-212121?logo=pfsense&logoColor=white)
@@ -64,10 +72,6 @@ My **core** objective: **To design and deploy the critical telemetry, alerting a
 ![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?logo=virustotal&logoColor=white)
 ![Cyber Kill Chain](https://img.shields.io/badge/Cyber_Kill_Chain-E3000F)
 ![Incident Response](https://img.shields.io/badge/Incident_Response-2E8B57)
-
-**AI & LLM Security**<br>
-![Ollama](https://img.shields.io/badge/Ollama-FFFFFF?logo=ollama&logoColor=black)
-![Local LLMs](https://img.shields.io/badge/Local_LLMs-000000)
 
 **Digital Forensics**<br>
 ![OSForensics](https://img.shields.io/badge/OSForensics-4B5259)
@@ -106,40 +110,29 @@ My **core** objective: **To design and deploy the critical telemetry, alerting a
 
 ---
 
-### 🖥️ Featured IT Support & Identity Management Projects
+### 🤖 Featured AI Security & LLM Engineering Projects
 
-#### 1. ☁️ Hybrid Cloud Identity & Endpoint Management
-**Active Directory to Microsoft Entra ID Synchronization & Intune MDM**
+#### 1. 🛡️ AI Agent Guardrail & Abuse Detection System
+**Zero-Trust 3-Layer FastAPI Security Proxy, OWASP LLM Top 10 & Wazuh SIEM Correlation**
 
-Architected a hybrid identity environment bridging an on-premises Active Directory Domain Controller with cloud identity and endpoint management services. Implemented Microsoft Entra Connect Sync for automated directory synchronization and configured Microsoft Intune MDM policies to enforce device compliance and security baselines across managed endpoints.
+Engineered a defense-in-depth security proxy for local tool-using AI agents (`FastAPI` + local `Ollama llama3.1:8b`), enforcing three independent inspection boundaries: **Layer 1** (direct/persona/Base64 prompt-injection blocking, Input DLP, and sliding-window rate limiting), **Layer 2** (Zero-Trust Tool Policy Engine defending against OWASP LLM08 path traversal and command injection), and **Layer 3** (Output DLP and system-prompt canary leak detection). Streams structured JSONL telemetry into Wazuh SIEM with custom rules (`100500`–`100506`)—including a Level 12 active abuse campaign correlation rule—and escalates high-severity events directly to Discord SOC triage.
 
-**Key Areas:** Hybrid Identity, Cloud Synchronization, Mobile Device Management (MDM), Active Directory Administration, Endpoint Compliance
+**Key Areas:** AI Agent Security, OWASP LLM Top 10, MITRE ATLAS, Detection Engineering, Red-Team Validation, SIEM Correlation
 
-**Tech Stack:** Windows Server, Active Directory, Microsoft Entra ID, Entra Connect Sync, Microsoft Intune, VirtualBox
+**Tech Stack:** Python, FastAPI, Ollama (`llama3.1:8b`), Wazuh SIEM, JSONL Telemetry, Discord Webhooks
 
-🔗 **Repository**: [Add Repository Link]
+🔗 **Repository**: [View AI Agent Guardrail & Abuse Detection System](https://github.com/LJPompey/project-x-ai-guardrail)
 
-#### 2. 🔐 IAM Expansion: Keycloak Identity Provider & Encrypted LDAPS
-**Containerized SSO Integration with Local Active Directory**
+#### 2. 🧠 Privacy-First, LLM-Assisted SOC Alert Triage Pipeline
+**Zero-Cloud-Egress Tier-1 SIEM Enrichment with Prompt-Injection Defenses**
 
-Expanded enterprise identity capabilities by deploying a Dockerized Keycloak Identity Provider on Ubuntu Server and federating it with local Active Directory over encrypted LDAPS. Secured directory authentication traffic with SSL/TLS certificates and validated user federation and centralized access management workflows.
+Built a fully local Tier-1 SOC alert triage pipeline integrating Wazuh SIEM (`wazuh-integratord`), a local Ollama (`llama3.1:8b`) inference server over an isolated host-only network, and Discord Rich Embeds. Sanitizes untrusted log telemetry inside XML boundaries to defeat log-based indirect prompt injection, enforces deterministic JSON triage output (root cause, MITRE ATT&CK mapping, false-positive assessment, containment steps), and persists every decision and inference latency metric to a local JSONL forensic audit trail. Validated against live SSH brute-force attacks and poisoned log payloads (~2.5s local latency).
 
-**Key Areas:** Identity & Access Management (IAM), LDAPS Encryption, Containerization, Linux Administration, Directory Federation
+**Key Areas:** SOC Automation, Local LLM Inference, Prompt Injection Defense, MITRE ATT&CK Mapping, Forensic Audit Logging
 
-**Tech Stack:** Keycloak, Docker, Ubuntu Server, Active Directory, LDAPS, SSL/TLS
+**Tech Stack:** Wazuh SIEM, Python, Ollama (`llama3.1:8b`), Discord API, Linux, VirtualBox Host-Only Networking
 
-🔗 **Repository**: [Add Repository Link]
-
-#### 3. 💻 Project X: Enterprise Network & Active Directory Homelab
-**Virtualized Enterprise Infrastructure, Network Segmentation, and Systems Administration**
-
-"Project X" is an end-to-end virtualized enterprise environment engineered in VirtualBox to simulate real-world corporate IT infrastructure, Active Directory administration, network routing, and security operations. Serves as the foundational backbone for my perimeter defense, identity federation, and SIEM detection engineering labs.
-
-**Key Areas:** Enterprise Virtualization, Active Directory & DNS/DHCP, Network Architecture, Systems Administration, Troubleshooting
-
-**Tech Stack:** VirtualBox, Windows Server, Ubuntu Server, pfSense (FreeBSD), Active Directory
-
-🔗 **Repository**: [View Project X: Enterprise Network Home Lab](https://github.com/LJPompey/Project-X-Enterprise-Network-Home-Lab)
+🔗 **Repository**: [View Privacy-First LLM SOC Triage Pipeline](https://github.com/LJPompey/project-x-llm-soc-triage)
 
 ---
 
@@ -177,3 +170,40 @@ Documents a live-fire incident response engagement involving the containment and
 **Tech Stack:** Windows Resource Protection (WRP/SFC), Command Line (CLI), Malwarebytes, HitmanPro, Windows OS
 
 🔗 **Repository**: [View Real-World Malware Remediation](https://github.com/LJPompey/Real-World-Malware-Remediation-Incident-Response)
+
+---
+
+### 🖥️ Featured IT Support & Identity Management Projects
+
+#### 1. ☁️ Hybrid Cloud Identity & Endpoint Management
+**Active Directory to Microsoft Entra ID Synchronization & Intune MDM**
+
+Architected a hybrid identity environment bridging an on-premises Active Directory Domain Controller with cloud identity and endpoint management services. Implemented Microsoft Entra Connect Sync for automated directory synchronization and configured Microsoft Intune MDM policies to enforce device compliance and security baselines across managed endpoints.
+
+**Key Areas:** Hybrid Identity, Cloud Synchronization, Mobile Device Management (MDM), Active Directory Administration, Endpoint Compliance
+
+**Tech Stack:** Windows Server, Active Directory, Microsoft Entra ID, Entra Connect Sync, Microsoft Intune, VirtualBox
+
+🔗 **Repository**: [Add Repository Link]
+
+#### 2. 🔐 IAM Expansion: Keycloak Identity Provider & Encrypted LDAPS
+**Containerized SSO Integration with Local Active Directory**
+
+Expanded enterprise identity capabilities by deploying a Dockerized Keycloak Identity Provider on Ubuntu Server and federating it with local Active Directory over encrypted LDAPS. Secured directory authentication traffic with SSL/TLS certificates and validated user federation and centralized access management workflows.
+
+**Key Areas:** Identity & Access Management (IAM), LDAPS Encryption, Containerization, Linux Administration, Directory Federation
+
+**Tech Stack:** Keycloak, Docker, Ubuntu Server, Active Directory, LDAPS, SSL/TLS
+
+🔗 **Repository**: [Add Repository Link]
+
+#### 3. 💻 Project X: Enterprise Network & Active Directory Homelab
+**Virtualized Enterprise Infrastructure, Network Segmentation, and Systems Administration**
+
+"Project X" is an end-to-end virtualized enterprise environment engineered in VirtualBox to simulate real-world corporate IT infrastructure, Active Directory administration, network routing, and security operations. Serves as the foundational backbone for my perimeter defense, identity federation, and SIEM detection engineering labs.
+
+**Key Areas:** Enterprise Virtualization, Active Directory & DNS/DHCP, Network Architecture, Systems Administration, Troubleshooting
+
+**Tech Stack:** VirtualBox, Windows Server, Ubuntu Server, pfSense (FreeBSD), Active Directory
+
+🔗 **Repository**: [View Project X: Enterprise Network Home Lab](https://github.com/LJPompey/Project-X-Enterprise-Network-Home-Lab)
